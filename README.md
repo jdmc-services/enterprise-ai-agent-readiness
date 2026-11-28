@@ -1,5 +1,20 @@
 # The Secure Enterprise AI Readiness Playbook
 
+
+## Audience & practical value
+
+For business and technology leaders, architects, security practitioners, educators, and professionals developing AI governance skills. Explore how an AI proposal becomes an accountable readiness decision with explicit risk and measurement boundaries.
+
+## Suggested portfolio exercise
+
+1. Review the [Synthetic Worked Assessment](08-validation/synthetic-validation-case.md).
+2. Complete the [Use-Case Intake](01-business-case/use-case-intake-template.md) for a fictional workflow.
+3. Identify three material risks, proposed controls, accountable owners, and evidence needed to verify the controls.
+4. Write a proceed, revise, pause, or reject recommendation with pilot success and stop criteria.
+
+**Deliverable:** A fictional assessment and executive decision brief. Distinguish assumptions from observations and proposed controls from controls you tested. Identify your own work and any tools or AI assistance used. This exercise does not deploy an agent or establish compliance.
+
+
 ## Enterprise AI Agent Readiness for Regulated Environments
 
 **A vendor-neutral operating framework for evaluating, governing, securing, piloting, and measuring enterprise AI agents.**
@@ -297,3 +312,14 @@ All public work is independently developed and intentionally separated from conf
 Released under the [MIT License](LICENSE).
 
 Use, adapt, and improve the framework under the MIT License, including its attribution requirements. Repository contribution rules and proposed engagement commitments do not add restrictions to that license; applicable privacy and confidentiality obligations remain separate.
+
+## Continue Exploring
+
+Part of the [James D. McClain Technology & Learning Lab](https://github.com/jdmc-services): enterprise infrastructure, cybersecurity, responsible AI, and workforce development.
+
+- [GitHub Portfolio & Skill-Validation Guide](https://github.com/jdmc-services/open-technology-learning-lab/blob/main/guides/github-portfolio-guide.md)
+- [Professional networking and employment](https://www.linkedin.com/in/jdmcclain/)
+- [Commercial advisory: JDMC Services](https://jdmcservices.com)
+- [Nonprofit education and mentoring: EmpowerTechPathway](https://empowertechpathway.org)
+
+Commercial and nonprofit activities have separate scopes. Keep inquiries and public examples free of confidential or sensitive information.
