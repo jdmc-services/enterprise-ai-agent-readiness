@@ -1,325 +1,472 @@
-# The Secure Enterprise AI Readiness Playbook
+# 🛡️ Enterprise AI Agent Readiness Playbook
 
+**Define the problem. Establish the boundaries. Test the controls. Measure the value.**
 
-## Audience & practical value
+A vendor-neutral educational framework for evaluating AI-assisted workflows
+and agents across infrastructure operations, service management,
+contact centers, enterprise knowledge, and nonclinical administration.
 
-For business and technology leaders, architects, security practitioners, educators, and professionals developing AI governance skills. Explore how an AI proposal becomes an accountable readiness decision with explicit risk and measurement boundaries.
+Connect business needs, secure architecture, human accountability,
+workforce readiness, and measurable outcomes before making a deployment
+or expansion decision.
 
-## Suggested portfolio exercise
+> 🧪 **Repository scope:** Documentation, reference architectures,
+> templates, and a synthetic worked assessment.
+>
+> This repository does not include a deployable production agent,
+> independently verified client results, or a compliance certification.
+> Examples are fictional, synthetic, or generalized educational scenarios.
+
+---
+
+## 🎯 What You Will Learn
+
+Use this playbook to practice:
+
+- Defining an operational problem without assuming AI is the solution.
+- Identifying accountable owners, users, data sources, and integrations.
+- Evaluating security, privacy, reliability, and human-impact risks.
+- Designing access boundaries and meaningful human approval.
+- Establishing baseline measurements and pilot acceptance criteria.
+- Preparing employees to use, verify, and support the capability.
+- Recommending whether to proceed, revise, pause, or reject a proposal.
+
+**A convincing demonstration is not sufficient evidence of readiness.**
+The objective is a documented decision supported by appropriate evidence.
+
+---
+
+## 🚀 Start Here
+
+No installation is required to read and use the documentation.
+
+1. Read [START-HERE.md](START-HERE.md).
+2. Review the [Synthetic Worked Assessment](08-validation/synthetic-validation-case.md).
+3. Complete the [Use-Case Intake](01-business-case/use-case-intake-template.md)
+   for a fictional workflow.
+4. Identify risks, proposed controls, owners, and missing evidence.
+5. Prepare a short recommendation with success and stop criteria.
+
+### Choose Your Starting Point
+
+| Your objective | Resource |
+|---|---|
+| Define the problem and proposed use | [Use-Case Intake](01-business-case/use-case-intake-template.md) |
+| Understand the technical pattern | [Reference Architecture](02-architecture/reference-architecture.md) |
+| Assess risk | [AI Risk Assessment](03-security-governance/ai-risk-assessment.md) |
+| Examine access and security controls | [Zero-Trust Agent Controls](03-security-governance/zero-trust-agent-controls.md) |
+| Define human oversight | [Human Approval Matrix](03-security-governance/human-approval-matrix.md) |
+| Establish a baseline | [Baseline Metrics](05-measurement/baseline-metrics.md) |
+| Define pilot acceptance | [Pilot Success Criteria](05-measurement/pilot-success-criteria.md) |
+| Examine financial assumptions | [ROI Model](05-measurement/roi-model.md) |
+| Prepare users and support staff | [Adoption Checklist](06-workforce-enablement/adoption-checklist.md) |
+
+---
+
+## 👥 Who This Is For
+
+| Audience | Practical value |
+|---|---|
+| **Business and technology leaders** | Connect AI proposals to business priorities, investment decisions, and accountability |
+| **Architects and practitioners** | Examine identity, retrieval, integration, resilience, and operational support |
+| **Security and governance professionals** | Identify risks, control requirements, approval boundaries, and evidence |
+| **Service and contact-center leaders** | Evaluate knowledge assistance, service reporting, routing, and employee support |
+| **Educators and learners** | Practice assessment, technical reasoning, and executive communication |
+| **Workforce-development professionals** | Plan role-based learning, adoption, and skill demonstrations |
+
+---
+
+## 🧭 Five Questions Before Selecting a Platform
+
+1. **Problem:** What needs to improve, and who owns the outcome?
+2. **Information:** Which data, systems, identities, and integrations are involved?
+3. **Risk:** What could fail, who could be affected, and how would it be detected?
+4. **Authority:** What may the system do, and which decisions remain with people?
+5. **Value:** What evidence would justify continuing, changing, or stopping?
+
+Compare AI with simpler alternatives, including better documentation,
+standard reporting, process changes, and conventional automation.
+
+---
+
+## 📂 Repository Map
+
+| Section | Contents | Decision supported |
+|---|---|---|
+| [01 — Business Case](01-business-case/) | Intake, value hypothesis, and pilot scorecard | Is the problem worth solving, and is AI appropriate? |
+| [02 — Architecture](02-architecture/) | Reference design, data flows, and integration inventory | How would the capability fit into the environment? |
+| [03 — Security & Governance](03-security-governance/) | Risk, identity, approval, and incident-response guidance | What controls and oversight are needed? |
+| [04 — Use Cases](04-use-cases/) | Service, contact-center, knowledge, and administrative scenarios | How can the method be applied? |
+| [05 — Measurement](05-measurement/) | Baselines, acceptance criteria, scorecards, and financial modeling | Did the pilot provide useful, defensible results? |
+| [06 — Workforce Enablement](06-workforce-enablement/) | Training and adoption guidance | Can people use and support the capability responsibly? |
+| [07 — Advisory Engagement](07-advisory-engagement/) | Engagement methods and scope considerations | How can responsibilities and deliverables be defined? |
+| [Partnership & Professional Boundaries](07-partnership-positioning/) | Collaboration and conflict-boundary considerations | What obligations and permissions need clarification? |
+| [08 — Synthetic Worked Assessment](08-validation/synthetic-validation-case.md) | Fictional analysis and recommendation | What does a completed assessment look like? |
+| [Diagrams](diagrams/) | Architecture and governance illustrations | How do the components relate? |
+| [Scripts](scripts/) | Repository-management utilities | How can maintainers reproduce and check the package? |
+
+Advisory and partnership materials are educational references.
+Their presence does not establish an available commercial service,
+partnership, referral arrangement, or organizational endorsement.
+
+---
+
+## 🏗️ Proposed Readiness Package
+
+A completed assessment should identify:
+
+- The problem, intended users, scope, and exclusions.
+- The accountable business owner and technical support owner.
+- Authoritative systems, data flows, and integration dependencies.
+- Identity, access, retention, and information-handling requirements.
+- Risks, proposed controls, and verification methods.
+- Human decision and approval responsibilities.
+- Baseline measures, pilot duration, and acceptance criteria.
+- Cost assumptions and resource requirements.
+- Monitoring, incident escalation, disablement, and recovery procedures.
+- User training and operational handoff.
+- A documented recommendation and unresolved conditions.
+
+**Creating these documents does not prove the controls are implemented
+or effective.**
+
+---
+
+## 🔐 Architecture & Governance Principles
+
+### 1. Begin with a Defined Operational Need
+
+Assign an owner and describe the desired outcome before selecting a tool.
+
+Record why AI is appropriate and what alternatives were considered.
+
+### 2. Preserve Authoritative Records
+
+Approved business systems remain the systems of record.
+
+AI-generated summaries, classifications, and recommendations must be
+distinguishable from source records and accepted decisions.
+
+### 3. Make Identity and Authority Explicit
+
+Document the execution identity for each component.
+
+Where supported and appropriate, use dedicated workload identities.
+Where delegated user access is used, preserve the user's permissions
+and record the delegation.
+
+Apply least privilege, approved credential management, access reviews,
+and a reliable access-revocation process.
+
+### 4. Preserve Source Permissions
+
+Retrieval must respect source authorization and data classification.
+
+Test that users cannot retrieve restricted information through the
+assistant, its tools, shared caches, logs, or conversation history.
+
+### 5. Treat Retrieved Content as Untrusted Input
+
+Documents, messages, web pages, and tool responses may contain malicious
+or misleading instructions.
+
+Separate retrieved information from governing instructions. Enforce
+authorization and action limits outside the model.
+
+Prompt instructions alone are not a security boundary.
+
+### 6. Keep People Accountable
+
+Define autonomy by action and risk.
+
+Require appropriate review for privileged, irreversible, safety-sensitive,
+externally binding, or otherwise consequential actions.
+
+Give reviewers the source information, proposed action, limitations,
+and context needed to make an informed decision.
+
+### 7. Design for Failure and Recovery
+
+Define safe failure behavior, escalation, disablement, and recovery.
+
+Disabling an agent may not undo an action already completed.
+Plan separately for rollback, correction, and downstream effects.
+
+### 8. Develop People Alongside the Technology
+
+Prepare users to recognize limitations, verify outputs, report errors,
+and use manual alternatives.
+
+Train support staff before operational handoff.
+
+---
+
+## 🧪 Evaluation & Pilot Lifecycle
+
+| Stage | Required output |
+|---|---|
+| **Define** | Problem, owner, users, scope, and alternatives |
+| **Map** | Data flows, identities, tools, dependencies, and authoritative records |
+| **Assess** | Risks, affected stakeholders, and control requirements |
+| **Design** | Access boundaries, approval gates, monitoring, and recovery |
+| **Baseline** | Current performance, quality, effort, and cost |
+| **Prepare** | Test cases, trained participants, success criteria, and stop conditions |
+| **Pilot** | Controlled execution with evidence collection |
+| **Review** | Results, limitations, residual risks, and recommendation |
+| **Operate or retire** | Approved support ownership, continued monitoring, or controlled shutdown |
+
+Real implementations require organization-specific authorization before
+using operational information or connecting to production systems.
+
+### Evaluation Cases to Include
+
+- Correct and incorrect source information.
+- Missing, stale, or conflicting records.
+- Requests outside the approved scope.
+- Unauthorized retrieval attempts.
+- Prompt-injection attempts in retrieved content.
+- Tool failures and unavailable dependencies.
+- Incorrect or unsupported recommendations.
+- Escalation and manual fallback.
+- Excessive usage, cost, or latency.
+
+Record the expected result, observed result, reviewer, defect,
+and corrective action.
+
+Do not describe a test as passed unless it was actually performed.
+
+---
+
+## 📊 Measure Value Without Overclaiming
+
+Select measures appropriate to the workflow.
+
+| Dimension | Example measures |
+|---|---|
+| **Quality** | Factual accuracy, source support, error rate, rework, and reopened work |
+| **Service** | Resolution time, completion rate, escalation quality, and repeat contacts |
+| **Efficiency** | Preparation time, search time, handling effort, and throughput |
+| **Adoption** | Appropriate usage, staff confidence, and support needs |
+| **Risk** | Access violations, security exceptions, privacy events, and failed controls |
+| **Economics** | Licensing, integration, support, review effort, and cost per completed task |
+
+Use consistent definitions, denominators, time periods, and workload context.
+
+Pair speed measures with quality and safety measures.
+Do not rank employees using activity counts alone.
+
+Distinguish:
+
+- **Modeled capacity value** from realized cash savings.
+- **Forecast benefits** from observed results.
+- **Gross benefit** from net benefit after costs.
+- **Synthetic examples** from real operational evidence.
+
+This public repository provides methods and fictional examples,
+not verified organizational performance results.
+
+---
+
+## 🎓 Workforce Readiness & Servant Leadership
+
+Successful adoption requires clear responsibilities and practical support.
+
+Include:
+
+- Role-based instruction and accessible documentation.
+- Scenario-based practice.
+- Output verification and approval responsibilities.
+- Security, privacy, and escalation expectations.
+- Support ownership and backup coverage.
+- Staff feedback and opportunities to improve the workflow.
+- Demonstrations that internal staff can operate the solution.
+
+Listen to the people closest to the work. Evaluate whether the change
+improves service and working conditions, not merely whether the technology
+is being used.
+
+---
+
+## 🧩 Portfolio Exercise
+
+### Job Wanted
+
+Evaluate a fictional AI-assisted workflow and prepare an executive
+readiness recommendation.
+
+### Why
+
+Practice translating an attractive idea into a decision supported by
+architecture, governance, measurement, and operational evidence.
+
+### Tasks
 
 1. Review the [Synthetic Worked Assessment](08-validation/synthetic-validation-case.md).
-2. Complete the [Use-Case Intake](01-business-case/use-case-intake-template.md) for a fictional workflow.
-3. Identify three material risks, proposed controls, accountable owners, and evidence needed to verify the controls.
-4. Write a proceed, revise, pause, or reject recommendation with pilot success and stop criteria.
+2. Complete the [Use-Case Intake](01-business-case/use-case-intake-template.md).
+3. Identify at least three material risks.
+4. Propose controls, accountable owners, and verification methods.
+5. Define baseline measures, success criteria, and stop conditions.
+6. Recommend **proceed, revise, pause, or reject**.
+7. Obtain peer feedback and document revisions.
 
-**Deliverable:** A fictional assessment and executive decision brief. Distinguish assumptions from observations and proposed controls from controls you tested. Identify your own work and any tools or AI assistance used. This exercise does not deploy an agent or establish compliance.
+### Rules
 
+- Use fictional, non-sensitive examples.
+- Distinguish assumptions from observations.
+- Label controls as proposed, implemented, or tested.
+- Identify your contribution, references, and any AI assistance.
+- Do not present the exercise as production experience or certification.
 
-## Enterprise AI Agent Readiness for Regulated Environments
+### What Done Looks Like
 
-**A vendor-neutral operating framework for evaluating, governing, securing, piloting, and measuring enterprise AI agents.**
+Submit:
 
-This repository helps leaders move from AI interest to a defensible readiness decision across regulated and mission-critical environments, including healthcare administration, IT service management, contact centers, infrastructure operations, and enterprise knowledge management.
-
-> **Scope and integrity statement:** This is an independently developed reference framework and educational portfolio. All examples are synthetic, generalized, or fictional. It contains no employer names, confidential information, protected data, production credentials, internal architecture, real network addresses, or proprietary operational metrics from any organization.
-
----
-
-**First visit?** Read [Start Here](START-HERE.md), then review the [Synthetic Worked Assessment](08-validation/synthetic-validation-case.md). To begin your own assessment, complete the [Use-Case Intake](01-business-case/use-case-intake-template.md). No installation is required.
-
-## Why This Framework Exists
-
-Enterprise AI adoption should not begin with a product demonstration. It should begin with a clearly owned operational problem, an approved data boundary, measurable success criteria, and enforceable human accountability.
-
-Every proposed AI agent must answer five questions before a platform decision is made:
-
-1. **Problem:** What operating problem are we solving, and who owns the outcome?
-2. **Data and systems:** What information, integrations, and systems of record are involved?
-3. **Risk:** What security, privacy, operational, and governance risks does the agent introduce?
-4. **Human control:** Which actions require human review or approval, and how is that boundary enforced?
-5. **Value:** Which baseline metrics will determine whether the pilot created measurable benefit?
-
-The destination is not an impressive demonstration. It is a documented decision to proceed, revise, pause, or reject the use case based on evidence.
+- A completed intake.
+- A simple architecture and data-flow description.
+- A risk and control register.
+- A human-approval matrix.
+- A measurement and evaluation plan.
+- A concise executive recommendation.
+- Unresolved questions and conditions for reassessment.
 
 ---
 
-## Framework Outcomes
+## ✅ Definition of a Completed Assessment
 
-This framework helps an organization produce:
+An assessment is complete when:
 
-* A prioritized AI-agent use-case inventory
-* A documented business problem and accountable owner
-* A data-flow and integration inventory
-* A Zero-Trust control model for human and nonhuman identities
-* A risk-tiered human-approval matrix
-* A security and privacy review package
-* Precommitted pilot success criteria
-* A baseline-driven measurement plan
-* An incident-response and kill-switch process
-* A workforce adoption and role-readiness plan
-* An executive decision package for scaling, revising, or stopping the pilot
+- The scope, owners, and intended outcome are clear.
+- Required information has been reviewed.
+- Assumptions and missing evidence are visible.
+- Controls have documented owners and verification requirements.
+- Pilot success and stop criteria are defined.
+- Workforce and support responsibilities are addressed.
+- The authorized reviewer records a decision.
 
----
-
-## Who This Is For
-
-* **CIOs and technology executives** deciding where AI agents belong in the operating model
-* **Enterprise and cloud architects** designing governed agent, retrieval, identity, and integration patterns
-* **CISOs and security leaders** extending Zero-Trust principles to AI agents and nonhuman identities
-* **Service-management leaders** evaluating help-desk and knowledge-assist capabilities
-* **Contact-center leaders** assessing agent-assist, workflow, quality, and customer-experience use cases
-* **Healthcare administrative leaders** evaluating nonclinical AI use cases within strict privacy and safety boundaries
-* **Program and finance leaders** requiring measurable value instead of vendor-generated projections
-* **Workforce-development leaders** preparing employees to use AI responsibly and effectively
-* **Consultants and implementation partners** needing a repeatable, vendor-neutral engagement method
+**Assessment completion is not deployment approval.**
+Production acceptance requires separately authorized implementation,
+testing, and operational handoff.
 
 ---
 
-## Start Here
+## 📚 Standards & Further Reading
 
-| Your Objective                   | Recommended Starting Point                                                       |
-| -------------------------------- | -------------------------------------------------------------------------------- |
-| Evaluate an AI-agent idea        | [Use-Case Intake Template](01-business-case/use-case-intake-template.md)         |
-| Classify the risk                | [AI Risk Assessment](03-security-governance/ai-risk-assessment.md)               |
-| Prepare for security review      | [Zero-Trust Agent Controls](03-security-governance/zero-trust-agent-controls.md) |
-| Understand the technical pattern | [Reference Architecture](02-architecture/reference-architecture.md)              |
-| Establish baseline measurements  | [Baseline Metrics](05-measurement/baseline-metrics.md)                           |
-| Define pilot success             | [Pilot Success Criteria](05-measurement/pilot-success-criteria.md)               |
-| Build the financial case         | [ROI Model](05-measurement/roi-model.md)                                         |
-| Define human oversight           | [Human Approval Matrix](03-security-governance/human-approval-matrix.md)         |
-| Plan workforce adoption          | [Adoption Checklist](06-workforce-enablement/adoption-checklist.md)              |
-| Review the complete pathway      | [Start Here](START-HERE.md)                                                      |
+Relevant reference material includes:
 
----
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
+- [NIST SP 800-207: Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
+- [OWASP GenAI LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)
+- [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
 
-## Framework Structure
+Identify the edition and publication date used in a specific assessment.
+Review changes before relying on a reference for a real implementation.
 
-| Section                                                 | Contents                                                                                   | Decision Supported                                                                |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
-| [01 — Business Case](01-business-case/)                 | Use-case intake, value hypothesis, and pilot scorecard                                     | Is this problem worth solving with an AI agent?                                   |
-| [02 — Architecture](02-architecture/)                   | Reference architecture, data-flow template, and integration inventory                      | How will the capability fit safely into the environment?                          |
-| [03 — Security and Governance](03-security-governance/) | Risk assessment, Zero-Trust controls, human approval, and incident response                | How will the agent be governed and controlled?                                    |
-| [04 — Use Cases](04-use-cases/)                         | Help desk, contact center, healthcare administration, and enterprise knowledge             | Where can the framework be applied?                                               |
-| [05 — Measurement](05-measurement/)                     | Baselines, pilot success criteria, scorecards, and ROI modeling                            | Did the pilot create defensible value?                                            |
-| [06 — Workforce Enablement](06-workforce-enablement/)   | Training plan and adoption checklist                                                       | Are employees prepared to use the capability responsibly?                         |
-| [07 — Advisory Engagement](07-advisory-engagement/)     | Advisory approach, service offerings, and engagement ethics                                | How can the framework support an independent engagement?                          |
-| [Partnership Positioning](07-partnership-positioning/)  | Independent opportunities, value proposition, meeting preparation, and conflict boundaries | How can opportunities be evaluated without compromising professional obligations? |
-| [08 — Synthetic Worked Assessment](08-validation/synthetic-validation-case.md) | Fictional assessment, scoring rationale, pilot conditions, and executive recommendation | How does the method organize a readiness decision? |
-| [Diagrams](diagrams/)                                   | Architecture, governance-lifecycle, and Zero-Trust control-plane diagrams                  | How do the framework components connect?                                          |
-| [Scripts](scripts/)                                     | Repository build, validation, and publishing utilities                                     | How can maintainers validate and reproduce the documentation package?             |
+References do not establish complete framework coverage, certification,
+endorsement, affiliation, or compliance.
+
+Healthcare-administrative examples require separate review of applicable
+privacy, security, contractual, and safety obligations. This repository
+does not authorize clinical use or patient-care decisions.
 
 ---
 
-## Core Design Principles
+## 🔒 Privacy & Professional Boundaries
 
-### Governance Precedes Deployment
+Do not contribute:
 
-No agent reaches users before the organization documents its risk tier, owner, data boundary, approval requirements, monitoring process, incident path, and shutdown procedure.
+- Employer or client records.
+- Patient, student, customer, or personnel information.
+- Real incident details that identify an organization or individual.
+- Internal architectures, network addresses, or configuration exports.
+- Credentials, tokens, private keys, or confidential contracts.
+- Nonpublic operational metrics or proprietary materials.
 
-### The System of Record Remains Authoritative
+Public contributions must use independently created fictional or
+synthetic information.
 
-Agents may retrieve, summarize, recommend, draft, classify, or route information. Approved enterprise platforms remain authoritative. An agent must not become an undocumented shadow system of record.
+For real work:
 
-### Identity Is the New Control Plane
+- Obtain authorization for the information, systems, and tools involved.
+- Respect ownership, licensing, confidentiality, and employment obligations.
+- Obtain permission before naming organizations or displaying logos.
+- Keep professional, educational, and commercial commitments distinct.
+- Do not imply access to an organization's executives or procurement.
+- Follow applicable conflict-review and procurement processes.
 
-Every AI agent should operate as an inventoried nonhuman identity with:
-
-* A named business and technical owner
-* Least-privilege access
-* Short-lived credentials where supported
-* Approved connector and tool scopes
-* Complete activity logging
-* Periodic access review
-* A tested disablement process
-
-### Retrieval Must Preserve Authorization
-
-An AI agent must not return information that the requesting user could not access through the authoritative source. Retrieval does not override data classification, role-based access, or minimum-necessary principles.
-
-### Humans Remain Accountable
-
-Autonomy is granted by action and risk tier—not by default. Consequential, irreversible, privileged, safety-sensitive, or externally binding actions require human review.
-
-The human approver must receive enough context to make an informed decision. An approval button without evidence is not meaningful oversight.
-
-### Value Must Be Measured
-
-Every pilot begins with a defined baseline and ends with a precommitted scorecard.
-
-Relevant measures may include:
-
-* Answer speed
-* Average handle time
-* Resolution time
-* Call or workflow completion rate
-* First-contact resolution
-* Escalation rate
-* Knowledge-search time
-* Rework and error rate
-* Employee adoption
-* Quality-review results
-* Security exceptions
-* Privacy incidents
-* Cost per completed interaction
-
-This public framework provides measurement methods and synthetic examples. It does not publish private organizational performance data.
-
-### Workforce Readiness Is an Architecture Requirement
-
-Technology adoption depends on whether employees understand the purpose, boundaries, risks, and escalation paths associated with the system.
-
-Workforce enablement should include:
-
-* Role-based learning
-* Short recurring microlearning
-* Scenario-based practice
-* Security and privacy responsibilities
-* Human-approval expectations
-* Clear escalation pathways
-* Career-development connections
-* Feedback loops that improve both the system and the work experience
-
-### Servant Leadership Guides Adoption
-
-AI transformation should increase human capability rather than reduce people to implementation variables.
-
-Leaders are responsible for:
-
-* Listening to employees closest to the workflow
-* Removing obstacles that prevent quality service
-* Protecting people from unsafe or poorly governed automation
-* Explaining why changes are being made
-* Giving employees practical learning opportunities
-* Preserving human dignity and accountability
-* Measuring whether technology improves service for both employees and the people they support
+See [Professional Conflict Boundaries](07-partnership-positioning/conflict-of-interest-boundary.md).
 
 ---
 
-## Reference Operating Lifecycle
+## 🛠️ Repository Maturity & Maintenance
 
-1. **Intake** — Define the operating problem without assuming a technology solution.
-2. **Ownership** — Assign an accountable business owner and supporting control owners.
-3. **Architecture** — Document identity, data, retrieval, tools, integrations, and systems of record.
-4. **Risk classification** — Assess security, privacy, operational, vendor, and human-impact risk.
-5. **Control design** — Apply least privilege, segmentation, approval gates, logging, testing, and shutdown controls.
-6. **Baseline measurement** — Capture current performance using authoritative reporting sources.
-7. **Pilot design** — Precommit scope, success thresholds, exclusions, duration, and stop conditions.
-8. **Workforce preparation** — Train participants on use, limitations, verification, and escalation.
-9. **Controlled execution** — Operate the pilot with monitoring, evidence collection, and change control.
-10. **Decision review** — Scale, revise, pause, or stop based on measured value and residual risk.
+**Current scope: a documentation framework with educational templates,
+reference patterns, and a synthetic worked assessment.**
 
----
+Maintainers should:
 
-## Zero-Trust Agent Control Model
+- Check internal and external links.
+- Review source dates and technical assumptions.
+- Keep examples fictional and non-sensitive.
+- Reconcile documentation with the repository's actual contents.
+- Update integrity manifests when covered files change.
+- Record which validation checks were performed and their limitations.
 
-| Control Area   | Minimum Expectation                                                         |
-| -------------- | --------------------------------------------------------------------------- |
-| Human identity | Authenticate every user and evaluate session context                        |
-| Agent identity | Register every agent as an owned, reviewable nonhuman identity              |
-| Authorization  | Enforce least privilege at the connector, tool, resource, and action levels |
-| Data access    | Preserve source permissions and classification during retrieval             |
-| Tool execution | Validate parameters server-side and restrict approved actions               |
-| Human approval | Require explicit approval for consequential or privileged actions           |
-| Segmentation   | Separate retrieval, orchestration, tools, and systems of record             |
-| Logging        | Record user, agent, source, tool, action, result, and approval evidence     |
-| Monitoring     | Detect anomalous retrieval, tool use, cost, and behavior                    |
-| Resilience     | Maintain tested kill switches, rollback procedures, and recovery paths      |
-| Vendor risk    | Document dependencies, model changes, data handling, and exit requirements  |
-| Consumption    | Apply rate limits, budget controls, and abnormal-usage alerts               |
+A repository script can check only the conditions it implements.
+It cannot establish organizational compliance, security effectiveness,
+or production readiness.
+
+### Repository Policies
+
+- [Security Policy](SECURITY.md)
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Repository Manifest](repository-manifest.json)
+- [MIT License](LICENSE)
 
 ---
 
-## Standards and Guidance
+## 👤 About the Author
 
-The framework is informed by the following standards and practitioner guidance:
+Maintained by **James D. McClain, MBA**.
 
-* **NIST AI Risk Management Framework 1.0** — governance, mapping, measurement, and risk management
-* **NIST Cybersecurity Framework 2.0** — govern, identify, protect, detect, respond, and recover
-* **NIST SP 800-207** — Zero-Trust Architecture
-* **[OWASP GenAI LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)** — current risks affecting LLM and generative-AI applications
-* **[OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)** — risks involving autonomous and tool-using agents
-* **ISO/IEC 42001** — AI management-system governance
-* **HIPAA security and privacy concepts** — minimum-necessary access and administrative safeguards for appropriate healthcare-administrative scenarios
+My professional focus connects enterprise infrastructure and communications,
+service operations, cybersecurity governance, practical AI adoption,
+and technology education.
 
-> **Important:** This repository is not an official certification, legal interpretation, regulatory determination, or substitute for qualified security, privacy, compliance, clinical, or legal review.
+This portfolio shares reusable methods and learning resources.
+Professional background does not independently validate every reference
+design or proposed control in this repository.
 
 ---
 
-## Repository Maturity
-
-**Status: Documentation framework with reference architectures, templates, and a synthetic worked assessment.**
-
-This repository contains templates, decision tools, control matrices, architectural patterns, diagrams, and repository-management scripts.
-
-It does not contain:
-
-* A deployable production AI agent
-* A certified compliance solution
-* Production infrastructure
-* Real organizational data
-* Employer-specific architecture
-* Protected health information
-* Production credentials or secrets
-* A guarantee that applying the framework eliminates AI risk
-
-Organizations must adapt, validate, test, approve, and monitor controls within their own legal, technical, operational, and risk environments.
-
----
-
-## Independent Partnership and Conflict Boundaries
-
-Independent consulting, publishing, education, nonprofit, and commercial activity must remain separate from current employment obligations.
-
-This repository follows these boundaries:
-
-* No employer names or logos without written authorization
-* No confidential employer information
-* No private operational metrics or architecture
-* No use of employer resources for outside commercial activity
-* No promise of access to employer executives, systems, or procurement processes
-* No compensation for influencing an employer decision
-* No independent agreement that improperly includes or commits a current employer
-* Formal procurement, ethics, security, and conflict-review processes must be respected
-
-See [Conflict-of-Interest Boundary](07-partnership-positioning/conflict-of-interest-boundary.md).
-
----
-
-## Governance of This Repository
-
-* [Security Policy](SECURITY.md)
-* [Contribution Guidelines](CONTRIBUTING.md)
-* [Code of Conduct](CODE_OF_CONDUCT.md)
-* [Repository Manifest](repository-manifest.json)
-* [MIT License](LICENSE)
-
-Contributions must remain vendor-neutral and may not include confidential organizational information, identifiable incident details, private architectures, protected data, or proprietary metrics.
-
----
-
-## About the Author
-
-This framework is maintained by **James D. McClain, MBA**, an enterprise IT and AI transformation leader with more than 20 years of experience across mission-critical infrastructure, cybersecurity, unified communications, service management, contact-center operations, AI governance, and technology workforce development.
-
-His practitioner approach connects secure architecture, measurable operational improvement, servant leadership, and career-centered workforce transformation.
-
-All public work is independently developed and intentionally separated from confidential employer information and employer-specific data.
-
----
-
-## License
+## ♻️ License & Attribution
 
 Released under the [MIT License](LICENSE).
 
-Use, adapt, and improve the framework under the MIT License, including its attribution requirements. Repository contribution rules and proposed engagement commitments do not add restrictions to that license; applicable privacy and confidentiality obligations remain separate.
+Preserve the notices and attribution required by the license.
+Third-party materials remain subject to their own terms.
 
-## Continue Exploring
+Repository contribution guidelines describe what maintainers accept.
+They do not change the permissions granted by the MIT License.
 
-Part of the [James D. McClain Technology & Learning Lab](https://github.com/jdmc-services): enterprise infrastructure, cybersecurity, responsible AI, and workforce development.
+Applicable privacy, confidentiality, and ownership obligations remain separate.
 
-- [GitHub Portfolio & Skill-Validation Guide](https://github.com/jdmc-services/open-technology-learning-lab/blob/main/guides/github-portfolio-guide.md)
-- [Professional networking and employment](https://www.linkedin.com/in/jdmcclain/)
-- [Commercial advisory: JDMC Services](https://jdmcservices.com)
-- [Nonprofit education and mentoring: EmpowerTechPathway](https://empowertechpathway.org)
+---
 
-Commercial and nonprofit activities have separate scopes. Keep inquiries and public examples free of confidential or sensitive information.
+## 🌐 Continue Learning & Connect
+
+Part of the
+[James D. McClain Technology & Learning Lab](https://github.com/jdmc-services):
+enterprise infrastructure, communications, cybersecurity, practical AI,
+and workforce development.
+
+- 📚 [Open Technology Learning Lab](https://github.com/jdmc-services/open-technology-learning-lab)
+- 🧰 [GitHub Portfolio & Skill-Validation Guide](https://github.com/jdmc-services/open-technology-learning-lab/blob/main/guides/github-portfolio-guide.md)
+- 🤝 [Connect on LinkedIn](https://www.linkedin.com/in/jdmcclain/)
+
+For professional opportunities, workshops, mentoring, or educational
+collaboration, connect through LinkedIn.
+
+Keep public contributions and inquiries free of confidential
+or sensitive information.
