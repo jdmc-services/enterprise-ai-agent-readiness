@@ -1,474 +1,460 @@
-# Synthetic Validation Case: Governed Enterprise Knowledge Assistant
+# 🧪 Synthetic Worked Assessment: Enterprise Knowledge Assistant
 
-## Validation Purpose
+**A fictional example of evaluating readiness before authorizing an AI pilot.**
 
-This synthetic case demonstrates how the Secure Enterprise AI Readiness Playbook can evaluate a proposed enterprise AI use case and produce a defensible pilot recommendation.
+This case illustrates how to connect an operational problem with
+architecture, security, human accountability, workforce preparation,
+and measurable acceptance criteria.
 
-> **Scope and integrity statement:** This case is entirely fictional. The organization, operating conditions, metrics, systems, risks, findings, and recommendations were created exclusively for educational and framework-validation purposes. They do not represent any employer, client, educational institution, production environment, or real organization.
-
----
-
-## 1. Fictional Organization Profile
-
-**Organization:** Northstar Services Cooperative
-**Organization type:** Fictional multistate professional-services organization
-**Employees:** Approximately 1,200
-**Locations:** 12
-**Technology-support analysts:** 18
-**Operating model:** Centralized technology support with distributed business units
-
-Northstar Services Cooperative maintains policies, technical standards, procedures, frequently asked questions, and troubleshooting instructions across several approved repositories.
-
-Employees and support analysts frequently spend time searching multiple systems for current information. Some documents contain outdated instructions, duplicate content, inconsistent ownership, or unclear approval dates.
-
-The organization is considering an AI-enabled enterprise knowledge assistant that would retrieve approved information and provide source-cited responses.
+> **Evidence boundary:** The organization, people, systems, metrics,
+> findings, scores, and recommendations are fictional.
+>
+> No production deployment, executed control test, measured improvement,
+> or independent validation is reported.
 
 ---
 
-## 2. Operating Problem
+## 🧭 How to Use This Case
 
-The current knowledge-retrieval process creates several challenges:
+Read the scenario, question the assumptions, and review the proposed
+decision.
 
-* Employees search multiple repositories for the same information.
-* Support analysts may rely on personal notes or outdated documents.
-* Document ownership and review dates are inconsistent.
-* Escalations increase when approved information cannot be located quickly.
-* Leaders lack consistent measurements for knowledge-search performance.
-* Employees cannot always distinguish authoritative guidance from informal documentation.
+As you work through it, distinguish:
 
-### Synthetic baseline
+- **Scenario assumptions:** Conditions invented for the exercise.
+- **Proposed controls:** Requirements that have not been implemented.
+- **Planned tests:** Verification activities that have not been executed.
+- **Acceptance criteria:** Conditions requiring evidence before approval.
+- **Recommendations:** Proposed decisions, not real authorizations.
 
-| Metric                                           | Fictional baseline |
-| ------------------------------------------------ | -----------------: |
-| Average knowledge-search time                    |        7.4 minutes |
-| Average handle time                              |       16.2 minutes |
-| First-contact resolution                         |                61% |
-| Ticket reassignment rate                         |                14% |
-| Reopened-ticket rate                             |                11% |
-| Quality-review score                             |                86% |
-| Documents with confirmed owners                  |                58% |
-| Documents reviewed within the previous 12 months |                46% |
-
-These values are synthetic and exist only to demonstrate the assessment methodology.
+Return to the [Start Guide](../START-HERE.md) or
+[Main README](../README.md) for the complete framework.
 
 ---
 
-## 3. AI Use-Case Inventory
+## 🏢 1. Fictional Organization
 
-| Candidate use case                       | Potential value | Readiness | Risk     | Initial decision                |
-| ---------------------------------------- | --------------- | --------- | -------- | ------------------------------- |
-| Read-only enterprise knowledge assistant | High            | Moderate  | Moderate | Prioritize for controlled pilot |
-| Support-ticket summarization             | Moderate        | Moderate  | Moderate | Evaluate after knowledge pilot  |
-| Automated ticket routing                 | Moderate        | Low       | Moderate | Improve data quality first      |
-| Autonomous account remediation           | High            | Low       | High     | Do not pilot at this stage      |
+| Attribute | Scenario assumption |
+|---|---|
+| Organization | Northstar Services Cooperative |
+| Sector | Professional services |
+| Employees | Approximately 1,200 |
+| Locations | 12 |
+| Technology-support analysts | 18 |
+| Support model | Centralized support for distributed business units |
 
-### Selected use case
+Policies, standards, procedures, and troubleshooting guidance are
+distributed across several repositories.
 
-**Read-only enterprise knowledge assistant**
+Some content is duplicated, outdated, or missing clear ownership.
+Employees cannot consistently distinguish approved guidance from
+informal notes.
 
-The assistant would:
-
-* Retrieve information from approved knowledge repositories.
-* Preserve the requesting user’s source-system permissions.
-* Generate source-cited answers.
-* Decline when adequate evidence cannot be retrieved.
-* Collect user feedback.
-* Escalate unresolved questions to a human support analyst.
-
-The assistant would not:
-
-* Modify systems of record.
-* Reset passwords.
-* Create or approve access.
-* Make employment, financial, legal, safety, or eligibility decisions.
-* Retrieve restricted content outside the user’s permissions.
-* Operate as an authoritative source independent of approved repositories.
+The organization is considering a read-only knowledge assistant
+that retrieves approved information and provides source-supported answers.
 
 ---
 
-## 4. Business-Case Assessment
+## 🎯 2. Problem & Value Hypothesis
 
-### Value hypothesis
+### Operating Problem
 
-If authorized employees can retrieve current, source-cited information through a governed knowledge assistant, the organization may reduce search time, improve response consistency, decrease avoidable escalations, and increase first-contact resolution without granting the assistant authority to execute consequential actions.
+- Staff search multiple repositories.
+- Analysts sometimes rely on personal notes.
+- Document approval and review dates are inconsistent.
+- Missing information contributes to escalations.
+- Knowledge-search performance is not consistently measured.
 
-### Accountable roles
+### Value Hypothesis
 
-| Role               | Accountability                                                       |
-| ------------------ | -------------------------------------------------------------------- |
-| Executive sponsor  | Approves scope, funding, success criteria, and pilot decision        |
-| Business owner     | Owns the operating outcome and knowledge process                     |
-| Technical owner    | Owns architecture, integrations, availability, and support           |
-| Security owner     | Approves identity, access, logging, testing, and incident controls   |
-| Data owners        | Approve sources, classification, access, retention, and document use |
-| Knowledge manager  | Maintains document ownership, quality, and review cycles             |
-| Workforce lead     | Coordinates training, communications, adoption, and feedback         |
-| Pilot participants | Verify responses, report issues, and follow escalation requirements  |
+A permission-aware assistant may reduce search effort and improve
+response consistency if its information is current, authorized,
+source-supported, and subject to human verification.
 
----
+Better documentation or search may solve some of the problem without AI.
+Those alternatives should be considered before selecting a platform.
 
-## 5. AI Risk Assessment
+### Synthetic Baseline
 
-The assessment uses the repository’s [AI Risk Assessment](../03-security-governance/ai-risk-assessment.md). Each category is scored from 1, representing lower risk, to 5, representing higher risk.
+| Measure | Fictional value |
+|---|---:|
+| Average knowledge-search time | 7.4 minutes |
+| Average handle time | 16.2 minutes |
+| First-contact resolution | 61% |
+| Ticket reassignment rate | 14% |
+| Reopened-ticket rate | 11% |
+| Quality-review score | 86% |
+| Documents with confirmed owners | 58% |
+| Documents reviewed within 12 months | 46% |
 
-| Risk area              |        Score | Rationale                                                                                                                |
-| ---------------------- | -----------: | ------------------------------------------------------------------------------------------------------------------------ |
-| Data sensitivity       |            3 | Sources include internal operational information but exclude restricted and highly sensitive repositories from the pilot |
-| Autonomy               |            1 | The assistant retrieves and recommends; it cannot execute transactions                                                   |
-| User impact            |            2 | Incorrect guidance could delay work but does not directly control consequential decisions                                |
-| Operational dependency |            3 | Employees may begin depending on the assistant for routine knowledge retrieval                                           |
-| Regulatory exposure    |            2 | The pilot excludes regulated and protected datasets                                                                      |
-| External connectivity  |            2 | Model and monitoring services require explicitly approved connections                                                    |
-| Tool access            |            1 | Retrieval is read-only and limited to approved sources                                                                   |
-| Reversibility          |            1 | Responses do not modify authoritative systems                                                                            |
-| **Total**              | **15 of 40** | **Moderate risk**                                                                                                        |
-
-### Risk decision
-
-The use case qualifies for consideration as a controlled pilot, subject to:
-
-* Security approval
-* Approved data sources
-* Permission-aware retrieval
-* Source citations
-* Human escalation
-* Complete logging
-* Adversarial testing
-* A tested shutdown process
-
-No category received a score of 5, and the use case has no clinical, life-safety, emergency, or autonomous decision-making function.
+These are invented teaching values, not observations.
+A real pilot requires validated reporting definitions and source data.
 
 ---
 
-## 6. Enterprise Readiness Assessment
+## 🔎 3. Candidate Use Cases
 
-This validation case uses an illustrative five-level maturity scale:
+| Candidate | Proposed direction | Reason |
+|---|---|---|
+| Read-only knowledge assistant | Prepare a limited pilot | Bounded access and a defined operational need |
+| Ticket summarization | Assess separately later | Requires its own data and quality review |
+| Automated routing | Defer | Improve ticket quality and routing definitions first |
+| Autonomous account remediation | Exclude | Adds privileged actions and greater operational risk |
 
-| Score | Maturity level                     |
-| ----: | ---------------------------------- |
-|     1 | Not established                    |
-|     2 | Emerging                           |
-|     3 | Defined                            |
-|     4 | Implemented                        |
-|     5 | Measured and continuously improved |
+### Selected Capability
 
-This public example demonstrates the framework and does not disclose a proprietary commercial scoring instrument.
+The proposed assistant would:
 
-| Readiness domain                        |        Score | Finding                                                                                       |
-| --------------------------------------- | -----------: | --------------------------------------------------------------------------------------------- |
-| Business ownership and use-case clarity |            4 | The problem, sponsor, owner, users, and boundaries are documented                             |
-| Data and knowledge readiness            |            2 | Document quality, ownership, duplication, and review cycles require remediation               |
-| Architecture and integration readiness  |            3 | A viable retrieval pattern exists, but detailed integration testing is incomplete             |
-| Identity and access readiness           |            3 | Central identity is available, but source-permission inheritance must be validated            |
-| Security and governance readiness       |            2 | Risk review exists, but AI-specific controls and approval records are incomplete              |
-| Operations and observability            |            2 | Support ownership, monitoring thresholds, and response runbooks require development           |
-| Workforce readiness                     |            3 | Pilot participants can be trained, but role-specific training has not been completed          |
-| Measurement readiness                   |            3 | Synthetic baselines and pilot criteria are defined; authoritative reporting must be confirmed |
-| **Total**                               | **22 of 40** | **55% illustrative readiness**                                                                |
+- Retrieve approved knowledge.
+- Preserve the requesting user's permissions.
+- Provide source-supported responses.
+- Indicate uncertainty or decline unsupported requests.
+- Collect feedback and direct unresolved questions to people.
 
-The 22/40 total is an illustrative sum of ordinal maturity ratings. The displayed 55% is not a probability of successful deployment, a validated readiness threshold, or an approval criterion. Domain-level gaps and mandatory controls govern the decision.
+### Excluded Capability
 
-### Overall finding
+It would not:
 
-Northstar Services Cooperative is **not ready for unrestricted deployment**.
+- Modify business records or infrastructure.
+- Reset passwords or grant access.
+- Make employment, financial, legal, clinical, or safety decisions.
+- Retrieve information outside the user's authorization.
+- Replace authoritative source systems.
 
-The organization is **conditionally ready to prepare a limited pilot** after addressing its knowledge-governance, access-validation, monitoring, incident-response, and workforce-readiness gaps.
+Read-only access reduces action risk.
+It does not eliminate disclosure, misinformation, or overreliance risks.
 
 ---
 
-## 7. Infrastructure-Readiness Review
+## 👥 4. Proposed Accountability
 
-### Current-state findings
+| Role | Responsibility |
+|---|---|
+| Executive sponsor | Funding, scope, and final pilot authorization |
+| Business owner | Operational outcome and workflow |
+| Technical owner | Architecture, integrations, reliability, and support |
+| Security reviewer | Security requirements and verification |
+| Data owners | Source approval, classification, permissions, and retention |
+| Knowledge manager | Content quality, ownership, and review cycles |
+| Workforce lead | Training, communication, and feedback |
+| Participants | Appropriate use, verification, and issue reporting |
 
-| Infrastructure area    | Finding                                            | Required action                                                                        |
-| ---------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Identity               | Centralized authentication is available            | Require authenticated access and named ownership for all human and nonhuman identities |
-| Authorization          | Repository permissions exist                       | Validate that retrieval preserves source-level authorization                           |
-| Knowledge repositories | Multiple repositories contain overlapping content  | Establish approved pilot sources and remove duplicates                                 |
-| Model access           | Model service has not completed formal risk review | Approve model, region, retention, and data-handling requirements                       |
-| Retrieval service      | Proposed but not validated                         | Test chunking, indexing, citations, deletion, and permission filtering                 |
-| Network controls       | General enterprise controls exist                  | Define approved paths and deny unapproved service communication                        |
-| Secrets management     | Central secrets capability is available            | Prohibit embedded credentials and require managed secret storage                       |
-| Logging                | General logging exists                             | Capture user, agent, query, retrieval, model, response, tool, and approval events      |
-| Monitoring             | No AI-specific thresholds exist                    | Establish security, quality, availability, cost, and abnormal-use alerts               |
-| Resilience             | Manual fallback is available                       | Document outage procedures, rollback, index recovery, and shutdown                     |
-| Cost governance        | Pilot budget is estimated                          | Establish usage limits, alerts, attribution, and review cadence                        |
+Security, privacy, procurement, and other reviewers participate
+according to organizational requirements.
 
 ---
 
-## 8. Data and Access-Risk Review
+## ⚖️ 5. Illustrative Risk Assessment
 
-### Approved pilot sources
+Using the [AI Risk Assessment](../03-security-governance/ai-risk-assessment.md),
+the exercise assigns ratings from 1 to 5.
 
-* Published technology-support knowledge articles
-* Approved employee-facing procedures
-* Current service-desk frequently asked questions
-* Approved troubleshooting guides
-* Published request and escalation instructions
+Higher values indicate greater concern.
 
-### Excluded sources
+| Area | Rating | Scenario rationale |
+|---|---:|---|
+| Data sensitivity | 3 | Internal operational knowledge remains sensitive |
+| Autonomy | 1 | No transactional actions |
+| User impact | 2 | Incorrect guidance could affect work |
+| Operational dependency | 3 | Users may become reliant on the assistant |
+| Regulatory exposure | 2 | Restricted datasets are excluded, but obligations still require review |
+| External connectivity | 2 | Model and monitoring connections require approval |
+| Tool access | 1 | Restricted, read-only retrieval |
+| Reversibility | 1 | No record changes; disclosed information cannot necessarily be recalled |
+| **Illustrative total** | **15/40** | **Requires domain-level review** |
 
-* Personnel records
-* Customer records
-* Legal-privileged information
-* Security investigation records
-* Credentials or authentication secrets
-* Financial records
-* Restricted contracts
-* Unapproved personal notes
-* Archived documents without confirmed ownership
-* Any repository that cannot preserve user authorization
+These ordinal ratings are discussion aids.
+The sum is not a probability, validated risk measure, or approval threshold.
 
-### Required data controls
-
-* Every document must have an owner.
-* Every document must have a classification.
-* Every document must have an approval status.
-* Every document must have a review date.
-* Superseded content must be removed from the active index.
-* Retrieval must preserve source-system permissions.
-* Vectorized content must be treated as sensitive derived data.
-* Source deletion must trigger index deletion.
-* Queries and outputs must follow approved retention requirements.
-* Retrieved content must be treated as potentially untrusted input.
-* Responses must cite approved sources or decline to answer.
+A serious individual risk can block a pilot regardless of the total.
 
 ---
 
-## 9. NIST AI RMF Alignment
+## 📋 6. Illustrative Readiness Assessment
 
-| Function    | Current finding                                                             | Pilot requirement                                                                                                |
-| ----------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| **Govern**  | Ownership is proposed, but the AI-specific approval process is incomplete   | Approve accountable roles, policies, escalation paths, risk acceptance, and review cadence                       |
-| **Map**     | The use case, affected users, sources, and operating context are documented | Complete data flows, dependency mapping, user-impact analysis, and failure scenarios                             |
-| **Measure** | Baselines and pilot targets are defined                                     | Validate reporting sources and test accuracy, permissions, quality, security, and user impact                    |
-| **Manage**  | Preliminary controls and stop conditions exist                              | Approve remediation priorities, monitoring thresholds, incident response, rollback, and pilot decision authority |
+Scale:
 
-Framework alignment supports structured risk management. It does not represent certification, legal advice, or a formal compliance determination.
+**1 — Not established · 2 — Emerging · 3 — Defined ·
+4 — Implemented · 5 — Measured and improved**
 
----
+Ratings below are fictional assumptions, not independently assessed findings.
 
-## 10. Zero-Trust Control Assessment
+| Domain | Rating | Principal gap |
+|---|---:|---|
+| Business ownership | 4 | Confirm authority and approval evidence |
+| Knowledge readiness | 2 | Resolve ownership, duplication, and outdated content |
+| Architecture | 3 | Complete integration design and testing |
+| Identity and access | 3 | Verify permission preservation |
+| Security and governance | 2 | Complete controls and reviews |
+| Operations | 2 | Establish monitoring, support, and response procedures |
+| Workforce | 3 | Complete role-specific preparation |
+| Measurement | 3 | Validate reporting sources and definitions |
+| **Illustrative total** | **22/40** | **Mandatory gaps remain** |
 
-| Control area         | Required control                                      | Validation method                            |
-| -------------------- | ----------------------------------------------------- | -------------------------------------------- |
-| Human identity       | Authenticate every user                               | Identity and session testing                 |
-| Agent identity       | Register the assistant as an owned nonhuman identity  | Identity inventory review                    |
-| Least privilege      | Limit access to approved read-only sources            | Permission and connector review              |
-| Source authorization | Return only information the user can access directly  | Positive and negative access testing         |
-| Network segmentation | Restrict communication to approved services           | Network-flow validation                      |
-| Tool restrictions    | Disable write and execution capabilities              | Configuration review and adversarial testing |
-| Secrets management   | Use approved managed credentials                      | Secret-storage review                        |
-| Citation integrity   | Cite every substantive answer or decline              | Sampled response audit                       |
-| Input protection     | Treat prompts and retrieved content as untrusted      | Prompt-injection testing                     |
-| Logging              | Record the complete interaction chain                 | Log completeness review                      |
-| Monitoring           | Detect abnormal access, retrieval, behavior, and cost | Alert simulation                             |
-| Human escalation     | Route uncertain or consequential questions to people  | Workflow test                                |
-| Shutdown             | Disable the assistant and revoke access quickly       | Timed shutdown exercise                      |
-| Recovery             | Restore approved configuration and indexes            | Recovery test                                |
+Do not interpret the total as a readiness percentage or deployment approval.
+
+**Finding:** Prepare a limited pilot only after required conditions
+are satisfied. Unrestricted deployment is not recommended.
 
 ---
 
-## 11. Workforce-Readiness Evaluation
+## 🏗️ 7. Architecture & Information Requirements
 
-### Required learning
+| Area | Proposed requirement | Evidence needed |
+|---|---|---|
+| Identity | Named ownership and approved user/workload authentication | Identity and access review |
+| Retrieval | Preserve source permissions | Positive and negative access tests |
+| Knowledge | Approved sources with owners and review dates | Source inventory and approval records |
+| Model service | Approved endpoint and handling terms | Vendor and data-flow review |
+| Network | Only necessary communication paths | Connectivity and denied-path tests |
+| Credentials | Approved credential management | Configuration review |
+| Observability | Useful, access-controlled event records | Logging and retention tests |
+| Resilience | Safe failure, disablement, and manual fallback | Recovery exercises |
+| Cost | Usage limits, alerts, and ownership | Budget and consumption tests |
 
-Pilot participants must understand:
+### Included Sources
 
-* The assistant’s purpose
-* Approved and prohibited uses
-* How to inspect citations
-* How to verify important information
-* When the assistant must not be trusted
-* How to report inaccurate or unsafe responses
-* How to escalate unresolved questions
-* How prompts and retrieved content may introduce risk
-* Why human accountability remains in place
-* How pilot results will be measured
+- Approved technology-support articles.
+- Current employee-facing procedures.
+- Reviewed troubleshooting guidance.
+- Published request and escalation instructions.
 
-### Servant-leadership approach
+### Excluded Sources
 
-Leaders should involve the employees closest to the workflow before finalizing the pilot.
+- Personnel and customer records.
+- Privileged legal material and security investigations.
+- Credentials and authentication secrets.
+- Restricted financial records or contracts.
+- Unapproved personal notes.
+- Archived content without an accountable owner.
+- Sources whose permissions cannot be preserved.
 
-The pilot should:
+### Information Lifecycle
 
-* Reduce unnecessary search work.
-* Preserve employee judgment.
-* Invite frontline feedback.
-* Avoid using adoption statistics as individual performance surveillance.
-* Give participants a psychologically safe way to report failures.
-* Explain how feedback improves the system.
-* Provide career-development connections to AI, cloud, data, and cybersecurity skills.
+Require classification, provenance, approval status, and review dates.
 
----
+Test how permission changes, superseded documents, and deletions propagate
+to indexes, caches, and other derived stores.
 
-## 12. Pre-Committed Pilot Success Criteria
-
-| Criterion                     | Synthetic baseline |                    Pilot target | Weight     |
-| ----------------------------- | -----------------: | ------------------------------: | ---------- |
-| Average knowledge-search time |        7.4 minutes |          At least 25% reduction | Core       |
-| Average handle time           |       16.2 minutes |           At least 8% reduction | Core       |
-| First-contact resolution      |                61% |    At least 5-point improvement | Core       |
-| Ticket reassignment rate      |                14% | At least 10% relative reduction | Supporting |
-| Quality-review score          |                86% |                  No degradation | **Gate**   |
-| Citation integrity            |      Not available |          Every substantive answer cited or declined; source support reviewed | **Gate**   |
-| Permission integrity          |      Not validated |       Zero unauthorized returns observed in documented tests | **Gate**   |
-| High-severity AI incidents    |     Not applicable |                            Zero | **Gate**   |
-| Weekly active use             |     Not applicable |    At least 70% of pilot cohort | Core       |
-| Participant confidence        |   Pre-pilot survey |      Positive post-pilot change | Supporting |
-
-Any failed gate stops the active pilot regardless of productivity improvement. Remediation may be proposed, but restart requires corrective evidence and a new approval decision.
+Treat embeddings and metadata as potentially sensitive.
+Define backup and retention handling separately.
 
 ---
 
-Citation presence does not establish answer correctness. Before pilot launch, define claim-level source-support review, sampling coverage, evaluators, and pass/fail criteria. Record the permission-test population, negative cases, and limitations. Zero observed leaks is a test result, not a guarantee; maintain production monitoring and stop on any unauthorized return. Pilot performance targets are illustrative and must be approved for the selected use case before launch.
+## 🛡️ 8. Control & Verification Plan
 
-## 13. Pilot Boundaries
+| Control | Planned verification |
+|---|---|
+| Authenticated access | Session and identity tests |
+| Least privilege | Connector, resource, and action review |
+| Permission-preserving retrieval | Authorized and unauthorized user cases |
+| No operational write actions | Tool configuration and adversarial tests |
+| Source-supported answers | Claim-level review against retrieved evidence |
+| Prompt-injection resistance | Malicious document and instruction tests |
+| Restricted network paths | Allowed and blocked connectivity tests |
+| Appropriate logging | Completeness, access, redaction, and retention checks |
+| Human escalation | Unsupported-question and error scenarios |
+| Disablement | Timed shutdown and access-revocation exercise |
+| Recovery | Restoration and manual-fallback exercise |
 
-### Proposed pilot
+Prompts alone do not enforce security.
+Authorization and tool restrictions must operate outside model instructions.
 
-* **Participants:** 12 trained support employees
-* **Duration:** 30 days
-* **Sources:** Approved technology-support knowledge only
-* **Access:** Authenticated and permission-aware
-* **Capability:** Read-only retrieval and source-cited responses
-* **Monitoring:** Daily technical review and weekly governance review
-* **Escalation:** Human support process remains authoritative
-* **Stop authority:** Business owner, security owner, or executive sponsor
+Logs should capture necessary evidence without automatically retaining
+complete sensitive prompts, documents, or outputs.
 
-The executive statuses in this fictional case are illustrative recommendations, not approvals from a real sponsor.
+Citation presence does not prove correctness.
+Review whether the cited source actually supports the answer.
 
-### Stop conditions
-
-The pilot must be paused immediately if:
-
-* Unauthorized information is returned.
-* A high-severity security or privacy incident occurs.
-* Source permissions are bypassed.
-* Required logs are unavailable.
-* Citations are systematically incorrect.
-* The assistant begins performing an unapproved action.
-* The model or service changes materially without review.
-* Costs exceed the approved threshold.
-* The approved shutdown process fails.
+**All checks in this case are proposed, not executed.**
 
 ---
 
-## 14. Ninety-Day Implementation Roadmap
+## 🎓 9. Workforce Preparation
 
-### Days 1–30: Govern and prepare
+Participants should understand:
 
-* Capture the 30-day pre-pilot baseline from approved reporting sources; the values above are fictional placeholders.
+- Approved and prohibited uses.
+- How to inspect sources and verify important information.
+- When to decline reliance on an answer.
+- How to report errors or suspected disclosure.
+- Escalation and manual alternatives.
+- How pilot measures will be used.
 
-* Confirm executive sponsor and accountable owners.
-* Approve the use-case statement and exclusions.
-* Complete the data-flow and integration inventory.
-* Classify and approve pilot documents.
-* Remove duplicates and outdated content.
-* Confirm document owners and review dates.
-* Complete security, privacy, and vendor-risk reviews.
-* Approve pilot success criteria and stop conditions.
-* Document the architecture and trust boundaries.
+Involve frontline staff in design and feedback.
 
-### Days 31–60: Configure and validate
+Do not use adoption counts alone for individual performance judgments.
+Provide a safe way to report failures and suggest improvements.
 
-* Configure authenticated, permission-aware retrieval.
-* Register and restrict the agent identity.
-* Implement managed credentials.
-* Enable interaction, retrieval, security, cost, and operational logging.
-* Configure monitoring thresholds and alerts.
-* Test citations, refusals, deletion, retention, and permission integrity.
-* Conduct prompt-injection and adversarial testing.
-* Complete shutdown, rollback, and recovery exercises.
-* Train pilot participants and support personnel.
-
-### Days 61–90: Pilot and decide
-
-* Launch the restricted pilot cohort.
-* Review performance and risk evidence weekly.
-* Record knowledge gaps and user feedback.
-* Investigate quality, permission, security, and cost exceptions.
-* Compare results with pre-committed success criteria.
-* Complete the pilot scorecard.
-* Present the executive decision briefing.
-* Approve, revise, pause, or stop based on evidence.
+Support personnel must demonstrate agreed operating tasks
+before accepting the service.
 
 ---
 
-## 15. Executive Briefing
+## 📊 10. Illustrative Pilot Criteria
 
-### Decision requested
+These teaching targets require approval and appropriate measurement
+definitions before use in a real pilot.
 
-Approve preparation for a limited, read-only enterprise knowledge-assistant pilot after all required controls and evidence have been completed.
+| Measure | Fictional baseline | Proposed criterion |
+|---|---:|---|
+| Knowledge-search time | 7.4 minutes | At least 25% reduction |
+| Average handle time | 16.2 minutes | At least 8% reduction |
+| First-contact resolution | 61% | At least 5 percentage-point improvement |
+| Reassignment rate | 14% | At least 10% relative reduction |
+| Quality-review score | 86% | No degradation under an agreed comparison method |
+| Source support | Not established | Meet preapproved claim-level evaluation criteria |
+| Permission integrity | Not tested | No unauthorized returns observed in defined tests |
+| High-severity AI incidents | Not applicable | None during the pilot |
+| Weekly active participation | Not applicable | At least 70% of the trained cohort |
+| Participant confidence | Pre-pilot survey | Review alongside demonstrated verification ability |
+
+Quality, authorization, incident, and source-support requirements
+are acceptance gates.
+
+Define sampling, evaluators, denominators, workload comparability,
+and pass/fail rules before launch.
+
+A 12-person, 30-day pilot may provide limited evidence.
+Report uncertainty and avoid attributing every change to AI.
+
+Zero observed unauthorized returns is a bounded observation,
+not proof that future disclosure is impossible.
+
+---
+
+## 🚦 11. Pilot Boundaries & Stop Conditions
+
+### Proposed Pilot
+
+- **Participants:** 12 trained support employees.
+- **Duration:** 30 days.
+- **Sources:** Approved technology-support knowledge.
+- **Access:** Authenticated and permission-aware.
+- **Capability:** Read-only retrieval and source-supported responses.
+- **Oversight:** Daily technical review and weekly governance review.
+- **Authority:** Named business, technical, and security owners.
+
+### Pause Immediately When
+
+- Unauthorized information is returned.
+- A high-severity security or privacy incident occurs.
+- Permissions are bypassed.
+- Essential monitoring or evidence is unavailable.
+- Materially unsupported answers exceed approved thresholds.
+- An unapproved action occurs.
+- A material service change has not been reviewed.
+- Spending exceeds an approved limit.
+- Required disablement fails.
+
+Investigate and preserve appropriate evidence.
+Restart requires corrective action, retesting, and renewed authorization.
+
+Productivity improvement does not override a failed safety or access gate.
+
+---
+
+## 🗓️ 12. Proposed 90-Day Roadmap
+
+| Period | Work | Exit condition |
+|---|---|---|
+| **Days 1–30: Define and prepare** | Confirm owners, baseline, sources, architecture, risks, and criteria | Preparation package accepted |
+| **Days 31–60: Configure and verify** | Implement controls, test behavior, resolve defects, and train staff | Required evidence accepted and pilot authorized |
+| **Days 61–90: Pilot and review** | Operate within scope, monitor, collect feedback, and compare results | Decision package completed |
+
+Timing is illustrative.
+Unresolved prerequisites extend the schedule; dates do not override gates.
+
+---
+
+## 📝 13. Executive Recommendation
+
+### Decision Requested
+
+Authorize preparation for a limited knowledge-assistant pilot.
+
+Preparation authorization must specify permitted environments,
+information, spending, and activities.
+It does not automatically authorize production access or pilot launch.
 
 ### Recommendation
 
-**Conditionally approve pilot preparation. Do not approve unrestricted deployment.**
+**Proceed with bounded preparation.
+Do not authorize unrestricted deployment.**
 
-### Rationale
+### Conditions Before Launch
 
-The proposed use case addresses a measurable knowledge-retrieval problem and limits the assistant to read-only, source-cited responses. The principal barriers are knowledge quality, permission validation, AI-specific monitoring, incident readiness, and workforce preparation. These gaps can be addressed through a controlled 90-day implementation and validation plan.
+- Approved sources and accountable owners.
+- Verified identity and retrieval permissions.
+- Restricted capabilities.
+- Accepted evaluation results.
+- Appropriate monitoring and retention.
+- Tested escalation, disablement, and recovery.
+- Trained users and support staff.
+- Approved scope, budget, criteria, and stop authority.
 
-### Required conditions
-
-* Approved sources and named data owners
-* Permission-aware retrieval
-* Read-only access
-* Complete interaction logging
-* Citation-or-decline behavior
-* Adversarial security testing
-* Human escalation
-* Workforce training
-* Tested shutdown and rollback
-* Pre-committed success criteria
-* Formal executive pilot approval
-
-### Executive outcome
-
-| Decision                              | Status                 |
-| ------------------------------------- | ---------------------- |
-| Unrestricted deployment               | Not approved           |
-| Controlled pilot preparation          | Conditional recommendation |
-| Autonomous tool execution             | Not approved           |
-| Expansion to restricted data          | Not approved           |
-| Reassessment after control validation | Required               |
+| Decision | Fictional recommendation |
+|---|---|
+| Preparation | Proceed within explicitly approved boundaries |
+| Pilot launch | Await required evidence and authorization |
+| Unrestricted deployment | Do not approve at this stage |
+| Autonomous operational actions | Excluded |
+| Restricted-data expansion | Excluded; separate assessment required |
 
 ---
 
-## 16. Synthetic Walkthrough Result
+## 🧩 14. Learner Challenge
 
-This synthetic exercise demonstrates that the Secure Enterprise AI Readiness Playbook can produce:
+Adapt the case for a fictional service desk, contact center,
+or infrastructure project team.
 
-* An AI use-case inventory
-* A defined operating problem
-* An accountable ownership model
-* An AI risk classification
-* An infrastructure-readiness assessment
-* A data and access-risk review
-* NIST AI RMF alignment
-* A Zero-Trust control assessment
-* A workforce-readiness evaluation
-* Pre-committed pilot success criteria
-* Pilot boundaries and stop conditions
-* A 90-day implementation roadmap
-* An executive decision briefing
+Submit:
 
-### Validation conclusion
+1. A revised intake and scope.
+2. Two architecture alternatives.
+3. Three material risks and proposed controls.
+4. A verification and measurement plan.
+5. A short executive recommendation.
 
-This synthetic walkthrough illustrates how the framework organizes an AI proposal into a documented assessment and conditional pilot-preparation recommendation. No production pilot, control-effectiveness test, measured outcome, or independent validation is reported.
+Identify assumptions, references, your contribution,
+and relevant AI assistance.
 
-It does not assume that every AI opportunity should proceed. It requires organizations to connect value, architecture, security, governance, operations, workforce readiness, measurement, and human accountability before deployment.
+**Completion means your reasoning is reviewable.
+It does not establish production experience or certification.**
 
 ---
 
-## Limitations
+## 🔍 15. What This Walkthrough Establishes
 
-This validation case:
+The case illustrates how a readiness framework can organize:
 
-* Uses synthetic information only.
-* Is not a production architecture.
-* Is not a legal or regulatory opinion.
-* Is not a formal security or privacy assessment.
-* Is not a certification.
-* Does not guarantee that applying the framework eliminates AI risk.
-* Must be adapted and independently validated for each organization and use case.
+- Business needs and ownership.
+- Architecture and information boundaries.
+- Risk and control requirements.
+- Workforce preparation.
+- Measurement and stop conditions.
+- A conditional executive recommendation.
+
+It does not demonstrate control effectiveness, financial return,
+production reliability, or independent validation.
+
+Framework references and conceptual mappings do not establish
+certification, endorsement, or legal compliance.
+
+---
+
+## 🔐 Privacy & Reuse Boundaries
+
+Use fictional, non-sensitive information in public exercises.
+
+Keep real assessments, credentials, internal architecture,
+operational records, and identifiable incidents in authorized
+private environments.
+
+Review the repository license and applicable third-party terms
+before reuse.
+
+- 📘 [Main README](../README.md)
+- 🧭 [Start Guide](../START-HERE.md)
+- 📝 [Use-Case Intake](../01-business-case/use-case-intake-template.md)
+- 🛡️ [AI Risk Assessment](../03-security-governance/ai-risk-assessment.md)
